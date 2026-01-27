@@ -1,0 +1,79 @@
+\documentclass[11pt]{article} \usepackage{amsmath}%
+\usepackage{fontenc}
+\usepackage{amsxtra}%
+\usepackage{amsfonts}%
+\usepackage{amssymb}%
+\usepackage{amsthm}
+\usepackage{color,hyperref}
+\hypersetup{colorlinks,breaklinks,
+	linkcolor=blue,urlcolor=blue,
+	anchorcolor=blue,citecolor=blue}
+
+\usepackage{enumitem}
+\usepackage[margin=0.75in]{geometry}
+\newcommand{\lbl}[1]{\textbf{\textsc{#1}}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\Aut}{\text{Aut} \,}
+\newcommand{\Inn}{\text{Inn} \,}
+\renewcommand{\phi}{\varphi}
+
+\begin{document}
+    \noindent \large \lbl{Math 250 --- Homework 2} \\
+    \noindent \large \lbl{Your name} \\
+    Questions are written in black. {\color{blue} Solutions are written in blue. }
+
+    \vspace{1cm}
+
+    \noindent \textbf{Bond and Keane 1.2.4} Write the negation of the following statements.
+    \begin{enumerate}[label=(\alph*)]
+        \item August is a hot month and September is sometimes cool.
+        \item Every member of the baseball team is complaining and not hitting.
+        \item Some cars are comfortable and not expensive.
+        \item Math tests are long or difficult. 
+    \end{enumerate}
+
+    \noindent \textbf{Bond and Keane 1.2.5} Write the negation of the following statements.
+    \begin{enumerate}[label=(\alph*)]
+        \item If $x$ and $y$ are real numbers such that $xy = 0$, then $x = 0$ or $y = 0$.
+        \item For every integer $x$, $x^2$ is odd and $x^3-1$ is divisible by 4. 
+        \item $\forall n$, $n$ an integer, $\exists$ an integer $k$ such that $n = 2k$ or $n = 2k+1$. 
+        \item $\exists$ a rational number $r \ni 1 < r < 2$. 
+        \item A real number can be greater than 2 or less than 1.
+        \item Some functions are neither differentiable at 0 nor continuous at 0. 
+    \end{enumerate}
+
+    \noindent \textbf{Bond and Keane 1.2.9} Consider the following statement $P$: ``If $n$ is an odd integer, then there exists an integer $x$ such that $n = 4x+1$ or $n = 4x+3$. 
+    \begin{enumerate}[label=(\alph*)]
+        \item Write the negation of $P$. 
+        \item Prove $P$ or $\neg P$. 
+    \end{enumerate}
+
+    \noindent \textbf{Bond and Keane 1.2.11} Let $P(x)$ and $Q(x)$ be open sentences containing the variable $x$. In each part of this problem, determine if the given statements $S$ and $T$ are logically equivalent. If they are, give a proof. If they are not, give an example of open sentences $P(x)$ and $Q(x)$ for which $S$ and $T$ are not logically equivalent. 
+    \begin{enumerate}[label=(\alph*)]
+        \item $S: \forall x, (P(x) \wedge Q(x))$. \\
+            $T: (\forall x, P(x)) \wedge (\forall x, Q(x))$. 
+        \item $S: \exists x \ni (P(x) \wedge Q(x)).$ \\
+        $T: (\exists x \ni P(x)) \wedge (\exists x \ni Q(x))$. 
+    \end{enumerate}
+
+    \noindent \textbf{Bond and Keane 1.3.12} Let $P, Q,$ and $R$ be statement forms. Prove that the statement form $P \implies (Q \vee R)$ is logically equivalent to the statement form $(P \wedge \neg Q) \implies R$. \\
+
+    \noindent \textbf{Bond and Keane 1.4.4} Write the contrapositive and converse of the following statements. 
+    \begin{enumerate}[label=(\alph*)]
+        \item If the power goes off, the food will spoil. 
+        \item If the light is on, then the door is not locked. 
+        \item If it is 9 a.m., then we started the test.
+    \end{enumerate}
+
+    \noindent \textbf{Bond and Keane 1.4.8} Professor Know-It-All tells Jonathan: ``If you get at least a B on the final exam, then you will pass the course.'' Jonathan passes the course. What can he conclude? 
+    \begin{enumerate}[label=(\alph*)]
+        \item He got at least a B on the final. 
+        \item He cannot conclude anything. 
+    \end{enumerate}
+    Give reasons for your answer. 
+\end{document}
