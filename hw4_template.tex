@@ -1,0 +1,68 @@
+\documentclass[11pt]{article} \usepackage{amsmath}%
+\usepackage{fontenc}
+\usepackage{amsxtra}%
+\usepackage{amsfonts}%
+\usepackage{amssymb}%
+\usepackage{amsthm}
+\usepackage{color,hyperref}
+\hypersetup{colorlinks,breaklinks,
+	linkcolor=blue,urlcolor=blue,
+	anchorcolor=blue,citecolor=blue}
+
+\usepackage{enumitem}
+\usepackage[margin=0.75in]{geometry}
+\newcommand{\lbl}[1]{\textbf{\textsc{#1}}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\Aut}{\text{Aut} \,}
+\newcommand{\Inn}{\text{Inn} \,}
+\renewcommand{\phi}{\varphi}
+
+\begin{document}
+    \noindent \large \lbl{Math 250 --- Homework 4} \\
+    \noindent \large \lbl{Solutions} \\
+    Questions are written in black. {\color{blue} Solutions are written in blue. }
+
+    \vspace{1cm}
+
+    \noindent \textbf{Bond and Keane 2.2.18} Let $A$, $B$, and $C$ be sets. Prove that if $A$ is not a subset of $C$, then $A$ is not a subset of $B$ or $B$ is not a subset of $C$. \\
+
+    \noindent \textbf{Bond and Keane 2.3.4} Let $A = \{ 0, 1, 2, 3, 4, 5\}$. 
+    \begin{enumerate}[label=(\alph*)]
+        \item Write 4 subsets of $A$. 
+        \item Write 3 elements of $\mathbf{P}(A)$. 
+        \item Write 3 subsets of $\mathbf{P}(A)$. 
+        \item Write 3 partitions of $A$. 
+    \end{enumerate}
+
+    \noindent \textbf{Bond and Keane 2.3.5} Let $A = \{ 0, 1, 2\}$.  Characterize the following statements as true or false. 
+    \begin{enumerate}[label=(\alph*)]
+        \item $\{0 \} \subseteq \mathbf{P}(A)$. 
+        \item $\{1, 2 \} \in \mathbf{P}(A)$.
+        \item $\{ \{0, 1\}, \{1 \} \}\subseteq \mathbf{P}(A)$. 
+        \item $\emptyset \in \mathbf{P}(A)$.
+        \item $\emptyset \subseteq \mathbf{P}(A)$
+        \item $\{ \emptyset \} \in \mathbf{P}(A)$
+        \item $\{ \emptyset \} \subseteq \mathbf{P}(A)$
+    \end{enumerate}
+
+    \noindent \textbf{Bond and Keane 2.3.6} Let $A$ and $B$ be sets contained in a universal set $U$. 
+    \begin{enumerate}[label=(\alph*)]
+        \item Prove that if $A \subseteq B$, then $\mathbf{P}(A) \subseteq \mathbf{P}(B)$. 
+        \item State the converse of part (a). Prove or disprove it. 
+    \end{enumerate}
+
+    \noindent \textbf{Problem 5} Use the well-ordering principle to show that if $S$ is any subset of the integers which is bounded below, then $S$ has a smallest element. (Here, $S$ is bounded below if there exists an integer $M$ such that $x \geq M$ for every $x \in S$. \\
+
+    \noindent \textbf{Bond and Keane 5.2.33} Suppose that $\mathbb{P}$ is a nonempty subset of $\Z$ with the following properties:
+    \begin{enumerate}
+        \item $\mathbb{P}$ is closed with respect to addition and multiplication
+        \item For every element $x$ of $\Z$, exactly one of the following properties holds: $x \in \mathbb{P}, x = 0,$ or $-x \in \mathbb{P}$. Prove that $\mathbb{P} = \Z_+$. 
+    \end{enumerate}
+    (Hint: First prove that $1 \in \mathbb{P}$ and then using induction, prove that $\Z_+ \subseteq \mathbb{P}$. Finally, prove that $\mathbb{P} \subseteq \Z_+$.)
+    
+\end{document}
