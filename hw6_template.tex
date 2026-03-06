@@ -1,0 +1,64 @@
+\documentclass[11pt]{article} \usepackage{amsmath}%
+\usepackage{fontenc}
+\usepackage{amsxtra}%
+\usepackage{amsfonts}%
+\usepackage{amssymb}%
+\usepackage{amsthm}
+\usepackage{color,hyperref}
+\hypersetup{colorlinks,breaklinks,
+	linkcolor=blue,urlcolor=blue,
+	anchorcolor=blue,citecolor=blue}
+
+\usepackage{enumitem}
+\usepackage[margin=0.75in]{geometry}
+\newcommand{\lbl}[1]{\textbf{\textsc{#1}}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\Aut}{\text{Aut} \,}
+\newcommand{\Inn}{\text{Inn} \,}
+\renewcommand{\phi}{\varphi}
+
+\begin{document}
+    \noindent \large \lbl{Math 250 --- Homework 6} \\
+    \noindent \large \lbl{Solutions} \\
+    Questions are written in black. {\color{blue} Solutions are written in blue. }
+
+    \vspace{1cm}
+
+    \noindent \textbf{Problem 1:} Let $\sim$ be a relation on $\mathbb{Z}$ defined as follows: $a \sim b$ if and only if $a^2-b^2$ is divisible by 4. 
+    \begin{enumerate}[label=(\alph*)]
+        \item Prove that $\sim$ is an equivalence relation on $\mathbb{Z}$. 
+        \item What are the equivalence classes for this relation? Describe them as explicitly as possible. (Hint: first, find a few integers that are equivalent to $1$ under this relation. Also find a few integers to $0$ under this relation. Formulate and prove a conjecture based on your observations.)
+    \end{enumerate}
+
+    \noindent \textbf{Bond and Keane 5.5.4} Prove that there are no integers $x, y, z$ such that $x^2+y^2=8z+3$. (Hint: first examine the possible values of $x^2$ mod 8.) \\
+
+    \noindent \textbf{Bond and Keane 5.5.16} Find the least positive integer $x$ that satisfies the following congruences:
+    \begin{enumerate}[label=(\alph*)]
+        \item $6x \equiv 57(\text{mod } 23)$ 
+    \end{enumerate}
+
+    \noindent \textbf{Bond and Keane 5.5.17} Find the multiplicative inverses of the following elements:
+    \begin{enumerate}[label=(\alph*)]
+        \item $[8]$ in $\mathbb{Z} / 17 \mathbb{Z}$
+        \item $[11]$ in $\mathbb{Z} / 54 \mathbb{Z}$
+        \item $[9]$ in $\mathbb{Z} / 16 \mathbb{Z}$
+    \end{enumerate}
+
+    \noindent \textbf{Bond and Keane 5.5.23} Let $p$ be a prime number and let $a,b,\in \mathbb{Z}$. 
+    \begin{enumerate}[label=(\alph*)]
+        \item Suppose that $a^2 \equiv b^2 (\text{mod } p)$. Prove that $a \equiv \pm b(\text{mod } p )$. (Hint: it is useful to notice that $[a]^2-[b]^2 = [0]$, and to recall that fields have no zero divisors.)
+        \item Does that result of part (a) hold if $p$ is not prime? Prove your answer. 
+    \end{enumerate}
+
+    \noindent \textbf{Bond and Keane 5.5.33} Let $f_n = 2^{2^n}+1$ be the $n$-th \textit{Fermat number}. 
+    \begin{enumerate}[label=(\alph*)]
+        \item Prove by induction that for all $n \geq 1$, $f_0 f_1 \cdot... f_{n-1} = f_{n}-2$. 
+        \item Use the previous part to prove that if $m$ and $n$ are distinct positive integers, than $f_n$ and $f_m$ are relatively prime. (Hint: try to show that a common prime factor $p$ would have to divide 2, and hence be equal to 2, and use this to arrive at a contradiction.)
+        \item Use part (b) to give another proof that there are infinitely many primes. 
+    \end{enumerate}
+\end{document}
