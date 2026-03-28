@@ -1,0 +1,50 @@
+\documentclass[11pt]{article} \usepackage{amsmath}%
+\usepackage{fontenc}
+\usepackage{amsxtra}%
+\usepackage{amsfonts}%
+\usepackage{amssymb}%
+\usepackage{amsthm}
+\usepackage{color,hyperref}
+\hypersetup{colorlinks,breaklinks,
+	linkcolor=blue,urlcolor=blue,
+	anchorcolor=blue,citecolor=blue}
+
+\usepackage{enumitem}
+\usepackage[margin=0.75in]{geometry}
+\newcommand{\lbl}[1]{\textbf{\textsc{#1}}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\Aut}{\text{Aut} \,}
+\newcommand{\Inn}{\text{Inn} \,}
+\renewcommand{\phi}{\varphi}
+
+\begin{document}
+    \noindent \large \lbl{Math 250 --- Homework 7} \\
+    \noindent \large \lbl{Solutions} \\
+    Questions are written in black. {\color{blue} Solutions are written in blue. }
+
+    \vspace{1cm}
+
+    \noindent \textbf{Problem 1:} Show that $\mathrm{LIM}_{n\to\infty} \frac{1}{n} = 0$. (You may use the fact that a rational number has a unique representation $\frac{a}{b}$ with $a$ and $b$ relatively prime.) \\
+   
+
+    \noindent \textbf{Problem 2:} Given any nonzero $x \in \mathbb{R}$, show that there is a multiplicative inverse $x^{-1} \in \mathbb{R}$ satisfying $xx^{-1} = x^{-1} x = 1$. (Hint: use the fact that $x$ can be approximated by a rational sequence which is bounded away from zero.) \\
+
+    \noindent \textbf{Problem 3:} Let $x$ and $y$ be positive real numbers. Prove that $x+y$ and $xy$ are positive. \\
+    
+    \noindent \textbf{Problem 4:} Show that for every real number $x$, there is exactly one integer $K$ such that $K \leq x < K+1$. (Hint: define $S = \{m \in \mathbb{Z} \, | \, m \leq x \}$. Use properties of the real numbers to show that $S$ is non-empty and bounded above. Then use the greatest lower bound property of the integers.) \\
+  
+    \noindent \textbf{Problem 5:} Let $x$ and $y$ be real numbers. 
+    \begin{enumerate}[label=(\alph*)]
+        \item Show that if $x \leq y + \eps$ for all real numbers $\eps > 0$, then $x \leq y$.\\
+        
+
+        \item Conclude that if $|x-y| \leq \eps$ for all real numbers $\eps > 0$ then $x = y$. \\
+        
+    \end{enumerate}
+
+\end{document}
