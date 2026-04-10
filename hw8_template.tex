@@ -1,0 +1,81 @@
+\documentclass[11pt]{article} \usepackage{amsmath}%
+\usepackage{fontenc}
+\usepackage{amsxtra}%
+\usepackage{amsfonts}%
+\usepackage{amssymb}%
+\usepackage{amsthm}
+\usepackage{color,hyperref}
+\hypersetup{colorlinks,breaklinks,
+	linkcolor=blue,urlcolor=blue,
+	anchorcolor=blue,citecolor=blue}
+
+\usepackage{enumitem}
+\usepackage[margin=0.75in]{geometry}
+\newcommand{\lbl}[1]{\textbf{\textsc{#1}}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\Aut}{\text{Aut} \,}
+\newcommand{\Inn}{\text{Inn} \,}
+\renewcommand{\phi}{\varphi}
+
+\begin{document}
+    \noindent \large \lbl{Math 250 --- Homework 8} \\
+    \noindent \large \lbl{Solutions} \\
+    Questions are written in black. {\color{blue} Solutions are written in blue. }
+
+    \vspace{1cm}
+
+    \noindent \textbf{Problem 1:} Suppose $\{x_n\}_{n=0}^\infty$ is a convergent sequence of real numbers, with a lower bound $x_n \geq a$ for some $a \in \mathbb{R}$. Show that 
+    \begin{align*}
+        \lim_{n \to \infty} x_n \geq a. 
+    \end{align*}
+
+      \noindent \textbf{Bond and Keane 3.1.6} Let $f: \Z \to \Z$ be defined by $f(n) = 2n+1$. What is wrong with the following proof that $\text{Im} \, f = \Z?$ \\
+    \begin{proof}
+        Let $y \in \Z$. Then $f\left( \frac{y-1}{2} \right) = 2 \left( \frac{y-1}{2} \right) + 1 = y$. Hence $y \in \text{Im} \, f$. Therefore, $\Z \subseteq \text{Im} \, f$. Since $\text{Im} \, f \subseteq \Z$ by definition, it follows that $\text{Im } f = \Z$. 
+    \end{proof}
+
+    \noindent \textbf{Bond and Keane 3.1.10} Let $f: \Z \to \Z$ be defined by 
+    \begin{align*}
+        f(n) = \begin{cases}
+            n+2, & \text{ if } n \text{ is even}, \\
+            2n, & \text{ if } n \text{ is odd}.
+        \end{cases}
+    \end{align*}
+    Let $\mathbb{E}$ denote the set of even integers and $\mathbb{O}$ denote the set of odd integers. 
+    \begin{enumerate}[label=(\alph*)]
+        \item Prove that $\text{Im } f = \mathbb{E}$. 
+        \item Prove that $f(\mathbb{E}) = \mathbb{E}$. 
+        \item Prove that $f(\mathbb{O}) = \{ n \in \mathbb{Z} | n = 4t+2 \text{ for some } t \in \Z \}.$ 
+        \item Let $X$ be the set of multiples of 4. Prove that $f(X) = f(\mathbb{O})$. 
+    \end{enumerate}
+
+    \noindent \textbf{Bond and Keane 3.1.19} Let $f: \Z \to \Z$ be defined by 
+    \begin{align*}
+        f(n) = \begin{cases}
+            \frac{n}{2}, & \text{ if } n \text{ is even},  \\
+            2n+4, & \text{ if } n \text{ is odd}. 
+        \end{cases}
+    \end{align*}
+    \begin{enumerate}[label=(\alph*)]
+        \item Compute $f^{-1}(\{11, 12, 13, 14, 15\})$. 
+        \item Compute $f^{-1} (\mathbb{E})$. Prove your answer. 
+    \end{enumerate}
+
+    \noindent \textbf{Bond and Keane 3.1.21} Let $f: A \to B$ be a function. Let $X$ be a subset of $A$. 
+    \begin{enumerate}[label=(\alph*)]
+        \item  Prove that $X \subseteq f^{-1} f(X))$. 
+        \item Given an example of a function $f: A \to B$ for some $A$ and $B$ and a subset $X$ of $A$ such that $X \neq f^{-1} (f(X))$. 
+    \end{enumerate}
+
+    \noindent \textbf{Bond and Keane 3.1.22} Let $f: A \to B$ be a function. Let $W$ be a subset of $B$. 
+    \begin{enumerate}[label = (\alph*)]
+        \item Prove that $f(f^{-1}(W)) \subseteq W$. 
+        \item Give an example of a function $f: A \to B$ for some $A$ and $B$ and a subset $W$ of $B$ such that $X \neq f(f^{-1}(W))$.
+    \end{enumerate} 
+
+\end{document}
